@@ -27,15 +27,12 @@ npm install vxe-design-nuxt -D
 
 ## Configuration
 
-> [!WARNING]
-> At present, the method cannot automatically obtain the context, and you need to manually configure [installMethods](#installmethods) in the options.
-
 ```ts
 export default defineNuxtConfig({
   modules: [
     'vxe-design-nuxt'
   ],
-  vxeUI: { /** Options */ }
+  vxeDesignSetting: { /** Options */ }
 })
 ```
 
