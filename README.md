@@ -29,7 +29,9 @@ export default defineNuxtConfig({
   modules: [
     'vxe-design-nuxt'
   ],
-  vxeDesignSetting: { /** Options */ }
+  vxeDesignSetting: {
+    // global: false // 是否按需加载
+  }
 })
 ```
 
